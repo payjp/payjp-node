@@ -239,6 +239,8 @@ namespace Payjp {
 
   type ThreeDSecureStatus = null | "unverified" | "verified" | "attempted" | "failed" | "error";
 
+  type Funding = null | "debit" | "prepaid";
+
   export interface Charge {
     object: "charge";
     amount: number;
@@ -308,6 +310,7 @@ namespace Payjp {
     email: string | null;
     phone: string | null;
     is_jp: boolean;
+    funding: Funding;
   }
 
   export interface Plan {
